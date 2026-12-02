@@ -1,0 +1,8 @@
+{
+  "prepared": "2026-12-02",
+  "basis": "Local project files inspected in this session and preceding reviews",
+  "claims": "Backend code, API routes, build configuration, and Angular routes/services were inspected. The frontend was added locally on a separate branch during earlier work. This review did not run the build or tests and does not claim production readiness, measured API latency, or verified end-to-end deployment.",
+  "limits": "The scheduling component uses rules and scoring; it should not be presented as a trained aerospace decision system. The inspected frontend/backend snapshots use configurable API origins that need alignment for a deployment. No actual launch-operations suitability is claimed.",
+  "implementation_included": false,
+  "repository_visibility_changed": false
+}
